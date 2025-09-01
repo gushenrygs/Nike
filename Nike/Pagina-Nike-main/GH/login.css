@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #fff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  background-color: #f4f4f4;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.login-box {
+  display: flex;
+  width: 100%;
+  min-height: 500px;
+}
+
+/* Painel esquerdo */
+.left-painel {
+  background-color: #111;
+  color: #fff;
+  flex: 1;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-painel .welcome-text h2 {
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.left-painel .welcome-text h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.left-painel .logo img {
+  width: 100px;
+  margin-top: 30px;
+}
+
+/* Painel direito */
+.right-painel {
+  flex: 1;
+  background-color: #fff;
+  padding: 40px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-container h2 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #111;
+  text-align: center;
+}
+
+input[type="text"],
+input[type="password"] {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.button {
+  padding: 12px;
+  background-color: #000000;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 90px;
+  left: 90px;
+  border-radius: 40px;
+  position: relative;
+  transition: background 0.3s ease;
+}
+
+.button:hover {
+  background-color: #333;
+}

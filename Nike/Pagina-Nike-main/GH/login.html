@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Nike</title>
+  <link rel="stylesheet" href="login.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="container">
+    <div class="login-box">
+      
+      <!-- Painel Esquerdo -->
+      <div class="left-painel">
+        <div class="welcome-text">
+          <h2>Olá,</h2>
+          <h1>Bem Vindo!</h1>
+        </div>
+        <div class="logo">
+          <img src="logo4.webp" alt="logo" />
+        </div>
+      </div>
+
+      <!-- Painel Direito -->
+      <div class="right-painel">
+        <div class="form-container">
+          <h2 id="mensagem">Olá, seja bem vindo!</h2>
+
+          <input type="text" id="palavra" placeholder="Usuário" required />
+          <input type="password" id="senha" placeholder="Senha" required />
+
+          <button href="pagina.html" onclick="verificarLogin()" id="botao" class="button">Entrar</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
